@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jojo George • Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="nav">
+      <div class="logo">JOJO <span>GEORGE</span></div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="reveal">
+        <div class="hero-tag">
+          <div class="hero-tag-dot"></div>
+          Software Engineer • CSBS • Web & ML
+        </div>
+        <h1 class="hero-title">
+          Hi, I’m <span>Jojo&nbsp;George</span>.<br />
+          I build animated UIs & data-driven systems.
+        </h1>
+        <p class="hero-text">
+          Motivated and detail-oriented B.Tech Computer Science and Business Systems
+          student with a strong foundation in software development, data structures,
+          and system design. I enjoy working on web applications, machine learning
+          ideas, and reliable backend systems.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn-primary zoom-target" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+            View my projects →
+          </button>
+          <button class="btn-ghost zoom-target" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            Let’s collaborate
+          </button>
+        </div>
+
+        <div class="hero-meta">
+          <div>
+            <span>4</span>
+            Major featured projects
+          </div>
+          <div>
+            <span>CSBS</span>
+            Tech + business mindset
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1 zoom-target">
+        <div class="orbit"></div>
+        <div class="hero-avatar">
+          <div class="hero-avatar-title">Software Engineering & Data Systems</div>
+          <div class="hero-avatar-meta">
+            <div>
+              Focus<br /><span style="color:#facc15;">Web • ML • Databases</span>
+            </div>
+            <div>
+              Stack<br /><span style="color:#93c5fd;">Java • Python • React</span>
+            </div>
+          </div>
+        </div>
+        <div class="floating-chip chip-1 zoom-target">
+          <span class="dot"></span>
+          Scroll & pointer animations
+        </div>
+        <div class="floating-chip chip-2 zoom-target">
+          🔁 Self-healing ML ideas
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title reveal">About</h2>
+      <p class="section-subtitle reveal delay-1">
+        Bridging modern web interfaces with robust data & ML systems.
+      </p>
+
+      <div class="about-grid">
+        <p class="about-text reveal">
+          I’m Jojo George from Kannur, Kerala, pursuing B.Tech in Computer Science and
+          Business Systems. I like working across the stack: from responsive, animated
+          web interfaces to machine learning pipelines and database design.
+          <br /><br />
+          My projects range from realtime heart attack risk prediction and self-healing
+          ML frameworks to real-world web apps like a raft booking system and an
+          application for a construction company. I also enjoy understanding business
+          workflows and translating them into working software.
+        </p>
+
+        <div class="about-highlights reveal delay-1">
+          <div class="pill">📚 B.Tech CSBS</div>
+          <div class="pill">💻 Web, ML & DB foundation</div>
+          <div class="pill">📊 Analytics & reporting basics</div>
+          <div class="pill">🤝 Communication & teamwork</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2 class="section-title reveal">Education</h2>
+      <p class="section-subtitle reveal delay-1">
+        Academic background shaping my technical and business perspective.
+      </p>
+
+      <div class="education-grid">
+        <div class="edu-card reveal zoom-target">
+          <div class="edu-degree">B.Tech in Computer Science and Business Systems</div>
+          <div class="edu-meta">
+            Vimal Jyothi Engineering College, Kannur · APJ Abdul Kalam Technological University<br />
+            2022 – 2026 (Pursuing)
+          </div>
+          <ul class="edu-list">
+            <li>Coursework includes data structures, algorithms, DBMS, OS, software engineering, ML, and business concepts.</li>
+            <li>Worked on realtime health prediction, self-healing ML framework, and web-based booking systems.</li>
+          </ul>
+        </div>
+
+        <div class="edu-card reveal delay-1 zoom-target">
+          <div class="edu-degree">Tech & Business Exposure</div>
+          <div class="edu-meta">
+            Self-learning & academic projects
+          </div>
+          <ul class="edu-list">
+            <li>Explored AI tools (ChatGPT, Gemini, Perplexity, Copilot) to speed up learning and prototyping.</li>
+            <li>Hands-on experience with project planning, requirement gathering, and documentation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-subtitle reveal delay-1">
+        Aligned with my resume: programming, web, ML tooling, and business skills.
+      </p>
+
+      <div class="skills-grid">
+        <!-- Programming Languages -->
+        <div class="skill-card reveal zoom-target">
+          <div class="skill-name">Programming Languages</div>
+          <div>Strong foundation in core programming and data structures.</div>
+          <div class="skill-tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">R</span>
+          </div>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="skill-card reveal delay-1 zoom-target">
+          <div class="skill-name">Web Technologies</div>
+          <div>Frontend and basic backend for modern web apps.</div>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+            <span class="tag">Flask</span>
+          </div>
+        </div>
+
+        <!-- Databases & Tools -->
+        <div class="skill-card reveal delay-2 zoom-target">
+          <div class="skill-name">Databases & Tools</div>
+          <div>Data handling, analysis, and development environments.</div>
+          <div class="skill-tags">
+            <span class="tag">SQL & DB Mgmt</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">PyCharm</span>
+            <span class="tag">Google Colab</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+
+        <!-- AI Tools & Business Analysis -->
+        <div class="skill-card reveal delay-3 zoom-target">
+          <div class="skill-name">AI Tools & Business Analysis</div>
+          <div>Leveraging AI assistants and understanding business workflows.</div>
+          <div class="skill-tags">
+            <span class="tag">ChatGPT</span>
+            <span class="tag">Perplexity</span>
+            <span class="tag">Gemini</span>
+            <span class="tag">MS Copilot</span>
+            <span class="tag">Req. Gathering</span>
+            <span class="tag">Process Docs</span>
+            <span class="tag">QA & Reporting</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-subtitle reveal delay-1">
+        The same key projects highlighted in my resume, with more visual context.
+      </p>
+
+      <div class="projects-grid">
+        <div class="project-card reveal zoom-target">
+          <div class="project-title">Realtime Heart Attack Risk Prediction</div>
+          <div class="project-meta">
+            Python • ML • Logistic Regression • Health domain
+          </div>
+          <p style="font-size:0.85rem; color:var(--muted);">
+            Developed a system that predicts heart attack risk using a Logistic
+            Regression model, collecting near realtime data from patients. Focused
+            on feature engineering, model evaluation, and presenting output clearly
+            for decision support.
+          </p>
+          <div class="project-links">
+            <a href="#">🔗 (Add live demo link)</a>
+            <a href="#">📦 (Add code repo link)</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-1 zoom-target">
+          <div class="project-title">
+            Adaptive Fault Tolerance in ML Systems: Self-Healing Framework
+          </div>
+          <div class="project-meta">
+            Model reliability • Uncertainty • Similarity-based fallback
+          </div>
+          <p style="font-size:0.85rem; color:var(--muted);">
+            Built a self-healing ML framework that detects and corrects
+            misclassifications in realtime using uncertainty-based fault detection
+            and similarity-based fallback predictions, improving model accuracy and
+            robustness on benchmark datasets.
+          </p>
+          <div class="project-links">
+            <a href="#">🧠 Concept / Documentation</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2 zoom-target">
+          <div class="project-title">Raft Booking Website</div>
+          <div class="project-meta">
+            Full-stack • Slot visualization • Capacity management
+          </div>
+          <p style="font-size:0.85rem; color:var(--muted);">
+            A real-world raft booking platform with time-slot visualization, raft
+            capacity management, and dedicated admin/user views. Focus on user-friendly
+            booking flow, allocation logic, and readiness for cloud deployment.
+          </p>
+          <div class="project-links">
+            <a href="#">🔗 (Add live site link)</a>
+            <a href="#">📦 (Add repo link)</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-3 zoom-target">
+          <div class="project-title">Construction Company Application</div>
+          <div class="project-meta">
+            Business UI • Project tracking • Data views
+          </div>
+          <p style="font-size:0.85rem; color:var(--muted);">
+            Application for a construction company to organize project details,
+            client information, and progress updates. Emphasizes clean navigation,
+            structured data display, and alignment with real business workflows.
+          </p>
+          <div class="project-links">
+            <a href="#">🔗 (Add live app link)</a>
+            <a href="#">📦 (Add repo link)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title reveal">Contact</h2>
+      <p class="section-subtitle reveal delay-1">
+        Open to internships, projects, and collaboration opportunities.
+      </p>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="contact-text">
+            If you’re looking for someone who can combine frontend development,
+            machine learning ideas, and database knowledge with an understanding of
+            business processes, feel free to reach out.
+          </p>
+          <div class="contact-info">
+  <span>📧 Email: <strong>jojogeorge621@gmail.com</strong></span>
+  <span>📱 Phone / WhatsApp: <strong>+91 8547926372</strong></span>
+  <span>🌐 Location: Kannur, Kerala, India</span>
+
+  <!-- NEW LINKS -->
+  <span>💼 LinkedIn: 
+    <a href="https://www.linkedin.com/in/jojo-george-44b6aa26a/" target="_blank" style="color:#93c5fd;">
+      linkedin.com/in/jojo-george-44b6aa26a
+    </a>
+  </span>
+
+  <span>🐙 GitHub:
+    <a href="https://github.com/Jojo-george" target="_blank" style="color:#93c5fd;">
+      github.com/Jojo-george
+    </a>
+  </span>
+</div>
+
+        </div>
+
+        <div class="contact-actions reveal delay-1">
+          <a
+            class="btn-primary zoom-target contact-btn"
+            href="mailto:jojogeorge621@gmail.com"
+          >
+            Email me ✉️
+          </a>
+          <a
+            class="btn-ghost zoom-target contact-btn"
+            href="https://wa.me/918547926372"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp me 💬
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Jojo George • Built with HTML, CSS, JS
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
